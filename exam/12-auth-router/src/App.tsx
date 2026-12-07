@@ -5,6 +5,6 @@ function AuthProvider({children}:{children:ReactNode}){const[user,setUser]=useSt
 function useAuth(){const c=useContext(AuthContext);if(!c)throw new Error("AuthProvider missing");return c}
 function Protected({children}:{children:ReactNode}){const{user}=useAuth();return user?children:<Navigate to="/login" replace/>}
 function Login(){const[name,setName]=useState("Student");const{login}=useAuth();const nav=useNavigate();return <main className="app"><section className="card stack"><h1>Login</h1><input value={name} onChange={e=>setName(e.target.value)}/><button onClick={async()=>{await login(name);nav("/profile")}}>Login</button></section></main>}
-function Profile(){const{user,logout}=useAuth();return <main className="app"><section className="card stack"><h1>Profile</h1><p>{"Привіт, "+(user?.name??"")}</p><button onClick={logout}>Logout</button></section></main>}
+function Profile(){const{user}=useAuth();return <main className="app"><section className="card stack"><h1>Profile</h1><p>{"Привіт, "+(user?.name??"")}</p></section></main>}
 function Home(){return <main className="app"><section className="card"><h1>Home</h1></section></main>}
 export default function App(){return <AuthProvider><BrowserRouter><Routes><Route path="/" element={<Home/>}/><Route path="/login" element={<Login/>}/><Route path="/profile" element={<Protected><Profile/></Protected>}/></Routes></BrowserRouter></AuthProvider>}
