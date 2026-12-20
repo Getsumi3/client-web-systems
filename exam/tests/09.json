@@ -1,0 +1,25 @@
+{
+  "id": 9,
+  "category": "Rendering",
+  "question": "Чому список порожній?",
+  "code": "const names = [\"Anna\", \"Oleh\", \"Ira\"];\n\nreturn (\n  <ul>\n    {names.map((name) => {\n      <li key={name}>{name}</li>;\n    })}\n  </ul>\n);",
+  "options": [
+    {
+      "key": "A",
+      "label": "map не працює з масивами рядків"
+    },
+    {
+      "key": "B",
+      "label": "key має бути числом"
+    },
+    {
+      "key": "C",
+      "label": "Callback нічого не повертає, тому map створює масив undefined"
+    },
+    {
+      "key": "D",
+      "label": "li не можна створювати всередині map"
+    }
+  ],
+  "correctAnswer": "C"
+}

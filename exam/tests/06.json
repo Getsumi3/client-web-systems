@@ -1,0 +1,25 @@
+{
+  "id": 6,
+  "category": "Keys / rendering",
+  "question": "Є редаговане поле в кожному рядку. Користувач вводить текст у першому input, потім видаляється перший елемент масиву. Чому текст може «переїхати» до іншого рядка?",
+  "code": "{tasks.map((task, index) => (\n  <input key={index} defaultValue={task.title} />\n))}",
+  "options": [
+    {
+      "key": "A",
+      "label": "Через defaultValue input завжди копіює весь масив"
+    },
+    {
+      "key": "B",
+      "label": "index прив'язує DOM-елемент до позиції, а не до конкретного task; після видалення позиції зміщуються"
+    },
+    {
+      "key": "C",
+      "label": "React не підтримує key у input"
+    },
+    {
+      "key": "D",
+      "label": "key має бути рядком, а не числом"
+    }
+  ],
+  "correctAnswer": "B"
+}

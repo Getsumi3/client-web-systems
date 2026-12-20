@@ -1,0 +1,25 @@
+{
+  "id": 8,
+  "category": "Rendering",
+  "question": "Що відобразиться?",
+  "code": "function App() {\n  return (\n    <>\n      {false}\n      {null}\n      {undefined}\n      <span>OK</span>\n    </>\n  );\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "false null undefined OK"
+    },
+    {
+      "key": "B",
+      "label": "null undefined OK"
+    },
+    {
+      "key": "C",
+      "label": "OK"
+    },
+    {
+      "key": "D",
+      "label": "Нічого"
+    }
+  ],
+  "correctAnswer": "C"
+}

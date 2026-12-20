@@ -1,0 +1,25 @@
+{
+  "id": 30,
+  "category": "React / reconciliation",
+  "question": "Що відбудеться, якщо компонент повертає однакове primitive value після setState?",
+  "code": "const [value, setValue] = useState(1);\n\nfunction update() {\n  setValue(1);\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "React гарантовано перерендерить компонент, бо setState завжди викликає render"
+    },
+    {
+      "key": "B",
+      "label": "React може проігнорувати оновлення, бо нове state значення рівне попередньому"
+    },
+    {
+      "key": "C",
+      "label": "React скине value в 0"
+    },
+    {
+      "key": "D",
+      "label": "React видалить компонент з дерева"
+    }
+  ],
+  "correctAnswer": "B"
+}

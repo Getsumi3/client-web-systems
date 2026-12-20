@@ -1,0 +1,25 @@
+{
+  "id": 7,
+  "category": "Rendering",
+  "question": "Що побачить користувач?",
+  "code": "function App() {\n  const count = 0;\n\n  return (\n    <div>\n      <h1>Tasks</h1>\n      {count && <p>Є завдання</p>}\n    </div>\n  );\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "Тільки Tasks"
+    },
+    {
+      "key": "B",
+      "label": "Tasks і текст Є завдання"
+    },
+    {
+      "key": "C",
+      "label": "Tasks і число 0"
+    },
+    {
+      "key": "D",
+      "label": "React нічого не відобразить"
+    }
+  ],
+  "correctAnswer": "C"
+}

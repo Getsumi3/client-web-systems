@@ -1,0 +1,25 @@
+{
+  "id": 12,
+  "category": "Events / forms",
+  "question": "Користувач натискає Submit. Чому браузер перезавантажує сторінку?",
+  "code": "function App() {\n  function handleSubmit() {\n    console.log(\"submit\");\n  }\n\n  return (\n    <form onSubmit={handleSubmit}>\n      <input />\n      <button>Send</button>\n    </form>\n  );\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "button усередині form не може викликати submit"
+    },
+    {
+      "key": "B",
+      "label": "потрібно викликати event.preventDefault() у submit handler"
+    },
+    {
+      "key": "C",
+      "label": "React автоматично вимикає нативний submit"
+    },
+    {
+      "key": "D",
+      "label": "потрібен onClick замість onSubmit"
+    }
+  ],
+  "correctAnswer": "B"
+}

@@ -1,0 +1,25 @@
+{
+  "id": 21,
+  "category": "Reducer",
+  "question": "Яка проблема в reducer?",
+  "code": "function reducer(state, action) {\n  switch (action.type) {\n    case \"add\":\n      state.items.push(action.item);\n      return state;\n    default:\n      return state;\n  }\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "reducer не може містити switch"
+    },
+    {
+      "key": "B",
+      "label": "state мутується, а reducer повертає те саме посилання"
+    },
+    {
+      "key": "C",
+      "label": "push у reducer завжди заборонений TypeScript"
+    },
+    {
+      "key": "D",
+      "label": "action.type має бути числом"
+    }
+  ],
+  "correctAnswer": "B"
+}

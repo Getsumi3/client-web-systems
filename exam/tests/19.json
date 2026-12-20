@@ -1,0 +1,25 @@
+{
+  "id": 19,
+  "category": "React.memo",
+  "question": "Батько rerenderиться 10 разів. Чи уникне Child rerender у цьому коді?",
+  "code": "const Child = React.memo(function Child({options}: {options: string[]}) {\n  return <div>{options.join(\", \")}</div>;\n});\n\nfunction Parent() {\n  const options = [\"A\", \"B\"];\n\n  return <Child options={options} />;\n}",
+  "options": [
+    {
+      "key": "A",
+      "label": "Так, тому що Child обгорнутий у React.memo"
+    },
+    {
+      "key": "B",
+      "label": "Так, якщо масив містить лише два елементи"
+    },
+    {
+      "key": "C",
+      "label": "Ні, бо на кожному render створюється новий масив з новим reference"
+    },
+    {
+      "key": "D",
+      "label": "Ні, бо React.memo працює лише з primitive props"
+    }
+  ],
+  "correctAnswer": "C"
+}

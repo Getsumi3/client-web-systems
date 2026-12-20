@@ -1,0 +1,25 @@
+{
+  "id": 20,
+  "category": "Context",
+  "question": "Чому Context consumer може rerender навіть тоді, коли дані всередині value не змінились?",
+  "code": "const value = { theme, toggleTheme };\n\nreturn (\n  <ThemeContext.Provider value={value}>\n    {children}\n  </ThemeContext.Provider>\n);",
+  "options": [
+    {
+      "key": "A",
+      "label": "Object literal створюється заново під час кожного render Provider"
+    },
+    {
+      "key": "B",
+      "label": "Context завжди ігнорує reference equality"
+    },
+    {
+      "key": "C",
+      "label": "consumer rerenderиться лише через useEffect"
+    },
+    {
+      "key": "D",
+      "label": "value у Context має бути тільки рядком"
+    }
+  ],
+  "correctAnswer": "A"
+}

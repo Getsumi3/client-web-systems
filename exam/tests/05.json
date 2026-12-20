@@ -1,0 +1,25 @@
+{
+  "id": 5,
+  "category": "useEffect / cleanup",
+  "question": "Яка проблема в цьому компоненті, якщо він монтується і розмонтовується багато разів?",
+  "code": "useEffect(() => {\n  window.addEventListener(\"resize\", handleResize);\n}, []);",
+  "options": [
+    {
+      "key": "A",
+      "label": "React забороняє addEventListener у useEffect"
+    },
+    {
+      "key": "B",
+      "label": "Обробник не видаляється під час unmount, тому можуть накопичуватися слухачі"
+    },
+    {
+      "key": "C",
+      "label": "useEffect автоматично видаляє всі window listeners"
+    },
+    {
+      "key": "D",
+      "label": "resize не генерує подій у браузері"
+    }
+  ],
+  "correctAnswer": "B"
+}

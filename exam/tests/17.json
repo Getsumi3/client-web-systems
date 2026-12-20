@@ -1,0 +1,25 @@
+{
+  "id": 17,
+  "category": "Derived state",
+  "question": "Що є найпростішим способом отримати total?",
+  "code": "const [items, setItems] = useState([\n  { price: 10, quantity: 2 },\n  { price: 5, quantity: 3 }\n]);",
+  "options": [
+    {
+      "key": "A",
+      "label": "Зберігати total окремо в state і вручну синхронізувати його"
+    },
+    {
+      "key": "B",
+      "label": "Обчислювати total під час render через reduce"
+    },
+    {
+      "key": "C",
+      "label": "Помістити total у Context, навіть якщо він потрібен одному компоненту"
+    },
+    {
+      "key": "D",
+      "label": "Виконувати setState у кожному render"
+    }
+  ],
+  "correctAnswer": "B"
+}

@@ -1,0 +1,25 @@
+{
+  "id": 11,
+  "category": "Events",
+  "question": "Що не так із цією кнопкою?",
+  "code": "function handleClick() {\n  console.log(\"clicked\");\n}\n\nreturn <button onClick={handleClick()}>Click</button>;",
+  "options": [
+    {
+      "key": "A",
+      "label": "Нічого: handler виконається лише після click"
+    },
+    {
+      "key": "B",
+      "label": "handler виконається під час render, а в onClick потрапить його результат, а не функція"
+    },
+    {
+      "key": "C",
+      "label": "onClick працює лише з arrow function"
+    },
+    {
+      "key": "D",
+      "label": "console.log заборонений у React"
+    }
+  ],
+  "correctAnswer": "B"
+}
