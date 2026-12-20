@@ -1,7 +1,5 @@
 = Питання 28
 
-*Категорія:* TypeScript / useState
-
 Що не так із цим state у strict TypeScript?
 
 [source,tsx]
@@ -14,7 +12,7 @@ setItems(prev => [...prev, "React"]);
 == Варіанти відповідей
 
 * *A.* useState не можна використовувати з масивами
-* *B.* Після useState([]) TypeScript може вивести занадто вузький тип, тому додавання string може дати помилку; тип масиву варто задати явно
+* *B.* TypeScript може неправильно вивести тип порожнього масиву
 * *C.* spread не можна використовувати з state
 * *D.* setItems завжди приймає лише string
 

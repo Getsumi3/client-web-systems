@@ -1,7 +1,5 @@
 = Питання 15
 
-*Категорія:* State / functional updates
-
 Що буде у count після одного кліку?
 
 [source,tsx]

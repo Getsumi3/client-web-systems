@@ -1,7 +1,5 @@
 = Питання 4
 
-*Категорія:* useEffect / dependencies
-
 Користувач змінює name з Anna на Olena. Що буде з title?
 
 [source,tsx]
@@ -20,7 +18,7 @@ return <h1>{title}</h1>;
 
 * *A.* title автоматично стане Olena
 * *B.* title залишиться порожнім
-* *C.* title встановиться на Anna під час першого запуску effect і далі не оновлюватиметься при зміні name
+* *C.* title залишиться Anna, бо effect запускається лише один раз
 * *D.* React перетворить title на undefined
 
 *Правильна відповідь:* *C*

@@ -1,7 +1,5 @@
 = Питання 25
 
-*Категорія:* useEffect / async
-
 Що не так у цьому коді?
 
 [source,tsx]
@@ -15,7 +13,7 @@ useEffect(async () => {
 == Варіанти відповідей
 
 * *A.* useEffect не можна використовувати для fetch
-* *B.* callback useEffect не повинен повертати Promise; async функцію краще оголосити всередині effect і викликати
+* *B.* seEffect не повинен повертати Promise
 * *C.* fetch не підтримує await
 * *D.* dependency array не можна робити порожнім
 

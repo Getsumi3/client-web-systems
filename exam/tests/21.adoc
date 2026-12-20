@@ -1,7 +1,5 @@
 = Питання 21
 
-*Категорія:* Reducer
-
 Яка проблема в reducer?
 
 [source,tsx]

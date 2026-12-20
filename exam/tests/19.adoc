@@ -1,7 +1,5 @@
 = Питання 19
 
-*Категорія:* React.memo
-
 Батько rerenderиться 10 разів. Чи уникне Child rerender у цьому коді?
 
 [source,tsx]

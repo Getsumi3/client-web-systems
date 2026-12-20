@@ -1,7 +1,5 @@
 = Питання 10
 
-*Категорія:* Rendering / nullish
-
 Що буде показано як результат value?
 
 [source,tsx]

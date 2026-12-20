@@ -1,7 +1,5 @@
 = Питання 27
 
-*Категорія:* TypeScript / props
-
 Що станеться під час typecheck?
 
 [source,tsx]

@@ -1,7 +1,5 @@
 = Питання 3
 
-*Категорія:* useEffect
-
 Чому цей компонент потрапляє в нескінченний цикл запитів?
 
 [source,tsx]
@@ -16,7 +14,7 @@ useEffect(() => {
 == Варіанти відповідей
 
 * *A.* useState не підтримує об'єкти
-* *B.* useEffect без dependency array запускається після кожного render, а setUser викликає новий render
+* *B.* Без dependency array useEffect запускається після кожного render
 * *C.* then(setUser) не можна використовувати з Promise
 * *D.* Бракує async у callback
 

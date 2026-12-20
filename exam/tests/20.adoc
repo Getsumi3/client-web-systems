@@ -1,7 +1,5 @@
 = Питання 20
 
-*Категорія:* Context
-
 Чому Context consumer може rerender навіть тоді, коли дані всередині value не змінились?
 
 [source,tsx]

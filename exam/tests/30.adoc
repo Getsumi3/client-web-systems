@@ -1,7 +1,5 @@
 = Питання 30
 
-*Категорія:* React / reconciliation
-
 Що відбудеться, якщо компонент повертає однакове primitive value після setState?
 
 [source,tsx]

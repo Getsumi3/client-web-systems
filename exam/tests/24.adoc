@@ -1,7 +1,5 @@
 = Питання 24
 
-*Категорія:* Conditional rendering
-
 Що побачить користувач, якщо tasks.length === 0?
 
 [source,tsx]

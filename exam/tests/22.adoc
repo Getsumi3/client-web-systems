@@ -1,7 +1,5 @@
 = Питання 22
 
-*Категорія:* Reducer / immutable update
-
 Який варіант коректно видаляє item з reducer state?
 
 [source,tsx]
