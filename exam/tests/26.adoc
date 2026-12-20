@@ -1,0 +1,29 @@
+= Питання 26
+
+*Категорія:* Async / race conditions
+
+Навіщо в ефекті використовують ignore?
+
+[source,tsx]
+----
+useEffect(() => {
+  let ignore = false;
+
+  fetchUser(id).then(user => {
+    if (!ignore) setUser(user);
+  });
+
+  return () => {
+    ignore = true;
+  };
+}, [id]);
+----
+
+== Варіанти відповідей
+
+* *A.* Щоб скасувати сам HTTP-запит на рівні браузера
+* *B.* Щоб не записати застарілий результат, якщо effect уже cleanup через зміну id або unmount
+* *C.* Щоб React не робив rerender
+* *D.* Щоб Promise став synchronous
+
+*Правильна відповідь:* *B*

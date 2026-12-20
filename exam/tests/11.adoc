@@ -1,0 +1,23 @@
+= Питання 11
+
+*Категорія:* Events
+
+Що не так із цією кнопкою?
+
+[source,tsx]
+----
+function handleClick() {
+  console.log("clicked");
+}
+
+return <button onClick={handleClick()}>Click</button>;
+----
+
+== Варіанти відповідей
+
+* *A.* Нічого: handler виконається лише після click
+* *B.* handler виконається під час render, а в onClick потрапить його результат, а не функція
+* *C.* onClick працює лише з arrow function
+* *D.* console.log заборонений у React
+
+*Правильна відповідь:* *B*

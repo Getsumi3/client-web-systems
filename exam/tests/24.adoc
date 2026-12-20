@@ -1,0 +1,19 @@
+= Питання 24
+
+*Категорія:* Conditional rendering
+
+Що побачить користувач, якщо tasks.length === 0?
+
+[source,tsx]
+----
+{tasks.length && <TaskList tasks={tasks} />}
+----
+
+== Варіанти відповідей
+
+* *A.* Нічого
+* *B.* 0
+* *C.* TaskList з порожнім масивом
+* *D.* React warning і нічого
+
+*Правильна відповідь:* *B*

@@ -1,0 +1,26 @@
+= Питання 1
+
+*Категорія:* State / batching
+
+Що відобразить компонент після натискання кнопки один раз?
+
+[source,tsx]
+----
+const [count, setCount] = useState(0);
+
+function handleClick() {
+  setCount(count + 1);
+  setCount(count + 1);
+}
+
+return <button onClick={handleClick}>{count}</button>;
+----
+
+== Варіанти відповідей
+
+* *A.* 0
+* *B.* 1
+* *C.* 2
+* *D.* React видасть помилку
+
+*Правильна відповідь:* *B*

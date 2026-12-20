@@ -1,0 +1,23 @@
+= Питання 30
+
+*Категорія:* React / reconciliation
+
+Що відбудеться, якщо компонент повертає однакове primitive value після setState?
+
+[source,tsx]
+----
+const [value, setValue] = useState(1);
+
+function update() {
+  setValue(1);
+}
+----
+
+== Варіанти відповідей
+
+* *A.* React гарантовано перерендерить компонент, бо setState завжди викликає render
+* *B.* React може проігнорувати оновлення, бо нове state значення рівне попередньому
+* *C.* React скине value в 0
+* *D.* React видалить компонент з дерева
+
+*Правильна відповідь:* *B*

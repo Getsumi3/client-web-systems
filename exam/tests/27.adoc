@@ -1,0 +1,29 @@
+= Питання 27
+
+*Категорія:* TypeScript / props
+
+Що станеться під час typecheck?
+
+[source,tsx]
+----
+type Props = {
+  userId: number;
+};
+
+function UserCard({ userId }: Props) {
+  return <div>{userId}</div>;
+}
+
+function App() {
+  return <UserCard userId="42" />;
+}
+----
+
+== Варіанти відповідей
+
+* *A.* Застосунок коректний, бо "42" автоматично стане number
+* *B.* TypeScript повідомить про несумісність string і number
+* *C.* React автоматично парсить props
+* *D.* Помилка виникне лише під час unmount
+
+*Правильна відповідь:* *B*

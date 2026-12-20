@@ -1,0 +1,26 @@
+= Питання 2
+
+*Категорія:* State / mutation
+
+Що станеться після натискання на кнопку?
+
+[source,tsx]
+----
+const [items, setItems] = useState(["A", "B"]);
+
+function addItem() {
+  items.push("C");
+  setItems(items);
+}
+
+return <button onClick={addItem}>{items.join(", ")}</button>;
+----
+
+== Варіанти відповідей
+
+* *A.* Компонент гарантовано покаже A, B, C
+* *B.* React завжди кине TypeError через push
+* *C.* Стан фактично мутований, але setItems отримує те саме посилання; React може не виконати потрібний rerender
+* *D.* Масив автоматично копіюється перед setItems
+
+*Правильна відповідь:* *C*

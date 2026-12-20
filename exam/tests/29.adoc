@@ -1,0 +1,30 @@
+= Питання 29
+
+*Категорія:* JavaScript / closures
+
+Що виведе код після виконання?
+
+[source,tsx]
+----
+let count = 0;
+
+function increment() {
+  count += 1;
+}
+
+function print() {
+  console.log(count);
+}
+
+increment();
+print();
+----
+
+== Варіанти відповідей
+
+* *A.* 0
+* *B.* 1
+* *C.* undefined
+* *D.* ReferenceError
+
+*Правильна відповідь:* *B*

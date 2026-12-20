@@ -1,0 +1,26 @@
+= Питання 13
+
+*Категорія:* Forms
+
+Що не так із цим input?
+
+[source,tsx]
+----
+const [name, setName] = useState("");
+
+return (
+  <input
+    value={name}
+    placeholder="Name"
+  />
+);
+----
+
+== Варіанти відповідей
+
+* *A.* input буде read-only, бо для controlled input немає onChange
+* *B.* value не можна використовувати у React
+* *C.* placeholder конфліктує з value
+* *D.* useState не працює з input
+
+*Правильна відповідь:* *A*

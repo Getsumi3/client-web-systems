@@ -1,0 +1,26 @@
+= Питання 4
+
+*Категорія:* useEffect / dependencies
+
+Користувач змінює name з Anna на Olena. Що буде з title?
+
+[source,tsx]
+----
+const [name, setName] = useState("Anna");
+const [title, setTitle] = useState("");
+
+useEffect(() => {
+  setTitle(name);
+}, []);
+
+return <h1>{title}</h1>;
+----
+
+== Варіанти відповідей
+
+* *A.* title автоматично стане Olena
+* *B.* title залишиться порожнім
+* *C.* title встановиться на Anna під час першого запуску effect і далі не оновлюватиметься при зміні name
+* *D.* React перетворить title на undefined
+
+*Правильна відповідь:* *C*

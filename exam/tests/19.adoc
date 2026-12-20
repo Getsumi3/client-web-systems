@@ -1,0 +1,27 @@
+= Питання 19
+
+*Категорія:* React.memo
+
+Батько rerenderиться 10 разів. Чи уникне Child rerender у цьому коді?
+
+[source,tsx]
+----
+const Child = React.memo(function Child({options}: {options: string[]}) {
+  return <div>{options.join(", ")}</div>;
+});
+
+function Parent() {
+  const options = ["A", "B"];
+
+  return <Child options={options} />;
+}
+----
+
+== Варіанти відповідей
+
+* *A.* Так, тому що Child обгорнутий у React.memo
+* *B.* Так, якщо масив містить лише два елементи
+* *C.* Ні, бо на кожному render створюється новий масив з новим reference
+* *D.* Ні, бо React.memo працює лише з primitive props
+
+*Правильна відповідь:* *C*

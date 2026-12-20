@@ -1,0 +1,30 @@
+= Питання 12
+
+*Категорія:* Events / forms
+
+Користувач натискає Submit. Чому браузер перезавантажує сторінку?
+
+[source,tsx]
+----
+function App() {
+  function handleSubmit() {
+    console.log("submit");
+  }
+
+  return (
+    <form onSubmit={handleSubmit}>
+      <input />
+      <button>Send</button>
+    </form>
+  );
+}
+----
+
+== Варіанти відповідей
+
+* *A.* button усередині form не може викликати submit
+* *B.* потрібно викликати event.preventDefault() у submit handler
+* *C.* React автоматично вимикає нативний submit
+* *D.* потрібен onClick замість onSubmit
+
+*Правильна відповідь:* *B*

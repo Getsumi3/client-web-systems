@@ -1,0 +1,27 @@
+= Питання 21
+
+*Категорія:* Reducer
+
+Яка проблема в reducer?
+
+[source,tsx]
+----
+function reducer(state, action) {
+  switch (action.type) {
+    case "add":
+      state.items.push(action.item);
+      return state;
+    default:
+      return state;
+  }
+}
+----
+
+== Варіанти відповідей
+
+* *A.* reducer не може містити switch
+* *B.* state мутується, а reducer повертає те саме посилання
+* *C.* push у reducer завжди заборонений TypeScript
+* *D.* action.type має бути числом
+
+*Правильна відповідь:* *B*

@@ -1,0 +1,25 @@
+= Питання 20
+
+*Категорія:* Context
+
+Чому Context consumer може rerender навіть тоді, коли дані всередині value не змінились?
+
+[source,tsx]
+----
+const value = { theme, toggleTheme };
+
+return (
+  <ThemeContext.Provider value={value}>
+    {children}
+  </ThemeContext.Provider>
+);
+----
+
+== Варіанти відповідей
+
+* *A.* Object literal створюється заново під час кожного render Provider
+* *B.* Context завжди ігнорує reference equality
+* *C.* consumer rerenderиться лише через useEffect
+* *D.* value у Context має бути тільки рядком
+
+*Правильна відповідь:* *A*

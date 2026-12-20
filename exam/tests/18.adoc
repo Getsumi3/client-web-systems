@@ -1,0 +1,21 @@
+= Питання 18
+
+*Категорія:* useMemo / memoization
+
+Чи гарантує useMemo в батьківському компоненті, що Child не буде rerender?
+
+[source,tsx]
+----
+const items = useMemo(() => buildItems(data), [data]);
+
+return <Child items={items} />;
+----
+
+== Варіанти відповідей
+
+* *A.* Так, useMemo автоматично вмикає React.memo для Child
+* *B.* Ні, useMemo стабілізує значення, але Child без memo все одно може rerender разом із батьком
+* *C.* Так, але тільки у StrictMode
+* *D.* Ні, useMemo взагалі не повертає значення
+
+*Правильна відповідь:* *B*

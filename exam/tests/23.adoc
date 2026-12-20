@@ -1,0 +1,21 @@
+= Питання 23
+
+*Категорія:* Keys
+
+Який key найкращий для списку, якщо task.id стабільний і унікальний?
+
+[source,tsx]
+----
+tasks.map(task => (
+  <TaskItem key={???} task={task} />
+))
+----
+
+== Варіанти відповідей
+
+* *A.* key={index}
+* *B.* key={Math.random()}
+* *C.* key={task.id}
+* *D.* key={Date.now()}
+
+*Правильна відповідь:* *C*

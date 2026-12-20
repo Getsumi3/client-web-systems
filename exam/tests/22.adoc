@@ -1,0 +1,19 @@
+= Питання 22
+
+*Категорія:* Reducer / immutable update
+
+Який варіант коректно видаляє item з reducer state?
+
+[source,tsx]
+----
+type State = { items: Item[] };
+----
+
+== Варіанти відповідей
+
+* *A.* state.items.splice(index, 1); return state;
+* *B.* return { ...state, items: state.items.filter(item => item.id !== id) };
+* *C.* state.items = state.items.filter(item => item.id !== id); return state;
+* *D.* state.items.pop(); return state;
+
+*Правильна відповідь:* *B*

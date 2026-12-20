@@ -1,0 +1,28 @@
+= Питання 8
+
+*Категорія:* Rendering
+
+Що відобразиться?
+
+[source,tsx]
+----
+function App() {
+  return (
+    <>
+      {false}
+      {null}
+      {undefined}
+      <span>OK</span>
+    </>
+  );
+}
+----
+
+== Варіанти відповідей
+
+* *A.* false null undefined OK
+* *B.* null undefined OK
+* *C.* OK
+* *D.* Нічого
+
+*Правильна відповідь:* *C*

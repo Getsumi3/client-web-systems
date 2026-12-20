@@ -1,0 +1,23 @@
+= Питання 3
+
+*Категорія:* useEffect
+
+Чому цей компонент потрапляє в нескінченний цикл запитів?
+
+[source,tsx]
+----
+const [user, setUser] = useState<User | null>(null);
+
+useEffect(() => {
+  api.getUser(id).then(setUser);
+});
+----
+
+== Варіанти відповідей
+
+* *A.* useState не підтримує об'єкти
+* *B.* useEffect без dependency array запускається після кожного render, а setUser викликає новий render
+* *C.* then(setUser) не можна використовувати з Promise
+* *D.* Бракує async у callback
+
+*Правильна відповідь:* *B*

@@ -1,0 +1,31 @@
+= Питання 14
+
+*Категорія:* Forms
+
+Який результат після натискання кнопки, якщо поле порожнє?
+
+[source,tsx]
+----
+const [value, setValue] = useState("");
+
+function save() {
+  if (!value.trim()) return;
+  console.log("saved");
+}
+
+return (
+  <>
+    <input value={value} onChange={e => setValue(e.target.value)} />
+    <button onClick={save}>Save</button>
+  </>
+);
+----
+
+== Варіанти відповідей
+
+* *A.* У консоль завжди виведеться saved
+* *B.* Нічого не станеться, доки value порожнє або складається лише з пробілів
+* *C.* React покаже TypeError
+* *D.* trim() змінить сам value
+
+*Правильна відповідь:* *B*
